@@ -1,5 +1,6 @@
 
-#include <stdio.h>
+/* Minimal declaration avoids requiring IntelliSense to locate stdio.h. */
+int printf(const char *format, ...);
 
 int main() {
     int num, i, isPrime;
